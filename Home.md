@@ -23,3 +23,29 @@ Video (testing rangefinder module): https://youtu.be/bJaUrZ7ZMj4
 Main parts of the laser rangefinder module are STM32F100C8T6 MCU, Si5351 dual PLL, APD (unknown type), laser diode, power sources.  
 Laser tape measure structure schematic:  
 ![](https://github.com/iliasam/Laser_tape_reverse_engineering/blob/master/Schematic/schematic_structure.png)  
+
+  
+Article about connecting laser rangefinder module to the Arduino:  
+https://www.hackster.io/iliasam/making-a-cheap-laser-rangefinder-for-arduino-4dd849  
+Video: https://youtu.be/FA4mfvgpOQQ  
+
+
+UART data example ("Firmware_dist_calculation_fast"):  
+DIST;01574;AMP;0993;TEMP;1343;VOLT;082\r\n  
+DIST - distance to object in mm.  
+AMP  - signal amplitude. 
+TEMP - APD temperature (raw ADC value).  
+VOLT - APD voltage. 
+String length is constant.  
+Distance data are transmitted continuously.  
+UART baudrate - 256000.  
+
+UART commands ("Firmware_dist_calculation_fast"):  
+"E" - enable laser and measurement process.  
+"D" - disable laser and measurement process.  
+"C" - start zero distance calibration. You need to run zero distance calibration at the first start. Place any white object at the distance > 10cm from the laser tape before calibration.  
+
+Distance measurement speed - near 60 Hz.  
+Distance measurement accuracy vary from 1 to 10 mm depending from the distance and surface type.  
+
+To get better results, small board with APD must be closed from external light.  
