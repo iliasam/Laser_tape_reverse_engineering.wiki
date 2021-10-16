@@ -13,7 +13,7 @@ https://github.com/iliasam/Laser_tape_reverse_engineering/tree/master/Code/Corte
   
 ### Where to find such modules?  
 X-40b laser tape: looks like older X-40 but have 85B installed. 
-
-Such module should contain 85b module: https://www.aliexpress.com/item/1005001394260306.html  Price is 22$
-This one also should have 85b module: https://www.aliexpress.com/item/1005001772064136.html  Price is 14$
+ 
+Such module should contain 85b module: https://www.aliexpress.com/item/1005001394260306.html  Price is 22$  
+This one also should have 85b module: https://www.aliexpress.com/item/1005001772064136.html  Price is 14$  
 
