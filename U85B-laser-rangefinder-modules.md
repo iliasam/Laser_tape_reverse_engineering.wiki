@@ -2,7 +2,8 @@ U85B is a name of modern modules that are used in laser tape measures.
 PCB of the module is marked as 85B.  
 Notice that pervious version of such modules is exists: 81B, but I can't guaranty that my firmware will work well at 81B hardware.  
 Module size: 41x17x7mm, Weight: ~4g  
-<img src="https://github.com/iliasam/Laser_tape_reverse_engineering/blob/master/PCB_photos/module_85b/dimensions.png" alt="drawing" width="500"/>  
+<img src="https://github.com/iliasam/Laser_tape_reverse_engineering/blob/master/PCB_photos/module_85b/dimensions.png" alt="drawing" width="500"/>
+<img src="https://github.com/iliasam/Laser_tape_reverse_engineering/blob/master/PCB_photos/module_85b/shop/image.jpg" alt="drawing" width="400"/>  
 Specific attribute of such modules: they have rectangular lens at the photodiode!
 
 You can see some information about reverse engineering this module here:  
