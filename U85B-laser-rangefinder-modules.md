@@ -11,6 +11,11 @@ https://github.com/iliasam/Laser_tape_reverse_engineering/tree/master/PCB_photos
   
 Firmware (including HEX files) is placed here:  
 https://github.com/iliasam/Laser_tape_reverse_engineering/tree/master/Code/CortexM0  
+Current changes of hardware and firmware (comparing to 701/703A modules) (10/2021):  
+* 85U modules are more sensitive at shorter distances (< 30 cm). Sensitivity of older bigger modules dropped significantly when object was close to rangefinder module.  
+* Firmware is not controlling beeper (it was used in calibration in prev. modules)  
+* External buttons are not used, calibration could be started only by UART command.  
+* You don't need to short pins (7-8) at PCB to get module enabled, just connect "PWRON" pin to power source pin.  
   
 ### Where to find such modules?  
 X-40b laser tape: looks like older X-40 but have 85B installed. 
