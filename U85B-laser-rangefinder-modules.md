@@ -7,11 +7,12 @@ Module size: 41x17x7mm, Weight: ~4g
 Specific attribute of such modules: they have rectangular lens at the photodiode!
   
 You can see some information about reverse engineering this module here:  
-https://github.com/iliasam/Laser_tape_reverse_engineering/tree/master/PCB_photos/module_85b  
+https://github.com/iliasam/Laser_tape_reverse_engineering/tree/master/PCB_photos/module_85b
+I do not draw schematic at this time.    
    
-### Firmware (including HEX files) is placed here:  
-https://github.com/iliasam/Laser_tape_reverse_engineering/tree/master/Code/CortexM0  
-Current changes of hardware and firmware (comparing to 701/703A modules) (10/2021):  
+Firmware (including HEX files) is placed here: https://github.com/iliasam/Laser_tape_reverse_engineering/tree/master/Code/CortexM0  
+  
+### Current changes of hardware and firmware (comparing to 701/703A modules) (10/2021):  
 * 85U modules are more sensitive at shorter distances (< 30 cm). Sensitivity of older bigger modules dropped significantly when object was close to rangefinder module.  
 * Firmware is not controlling beeper (it was used in calibration in prev. modules)  
 * External buttons are not used, calibration could be started only by UART command.  
