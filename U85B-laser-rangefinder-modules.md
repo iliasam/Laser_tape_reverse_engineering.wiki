@@ -21,5 +21,7 @@ Current changes of hardware and firmware (comparing to 701/703A modules) (10/202
 X-40b laser tape: looks like older X-40 but have 85B installed. 
  
 Such module should contain 85b module: https://www.aliexpress.com/item/1005001394260306.html  Price is 22$  
+<img src="https://github.com/iliasam/Laser_tape_reverse_engineering/blob/master/PCB_photos/module_85b/shop/type1_imageA.jpg" alt="drawing" height="400"/>
+<img src="https://github.com/iliasam/Laser_tape_reverse_engineering/blob/master/PCB_photos/module_85b/shop/type1_imageB.jpg" alt="drawing" height="400"/>    
 This one also should have 85b module: https://www.aliexpress.com/item/1005001772064136.html  Price is 14$  
 
