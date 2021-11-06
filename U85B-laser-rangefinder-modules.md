@@ -19,11 +19,15 @@ Firmware (including HEX files) is placed here: https://github.com/iliasam/Laser_
 * You don't need to short pins (7-8) at PCB to get module enabled, just connect "PWRON" pin to power source pin.  
   
 ### Where to find such modules?  
-X-40b laser tape: looks like older X-40 but have 85B installed. 
- 
+X-40 laser tape: looks like older X-40 but have 85B installed.  
+<img src="https://github.com/iliasam/Laser_tape_reverse_engineering/blob/master/PCB_photos/module_85b/shop/x-40_new.jpg" alt="drawing" height="400"/>
+  
 Such module should contain 85b module: https://www.aliexpress.com/item/1005001394260306.html  
 Price is 22$  
 <img src="https://github.com/iliasam/Laser_tape_reverse_engineering/blob/master/PCB_photos/module_85b/shop/type1_imageA.jpg" alt="drawing" height="400"/>
 <img src="https://github.com/iliasam/Laser_tape_reverse_engineering/blob/master/PCB_photos/module_85b/shop/type1_imageB.jpg" alt="drawing" height="400"/>    
-This one also should have 85b module: https://www.aliexpress.com/item/1005001772064136.html  
+  
+This one also should have 85b module - D30 mini: https://www.aliexpress.com/item/1005001772064136.html  
 Price is 14$   
+<img src="https://github.com/iliasam/Laser_tape_reverse_engineering/blob/master/PCB_photos/module_85b/shop/d30_mini.jpg" alt="drawing" height="400"/>
+<img src="https://github.com/iliasam/Laser_tape_reverse_engineering/blob/master/PCB_photos/module_85b/shop/d30_inside.jpg" alt="drawing" height="400"/>  
