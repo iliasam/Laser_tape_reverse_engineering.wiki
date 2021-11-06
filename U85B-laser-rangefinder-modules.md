@@ -19,7 +19,8 @@ Firmware (including HEX files) is placed here: https://github.com/iliasam/Laser_
 * You don't need to short pins (7-8) at PCB to get module enabled, just connect "PWRON" pin to power source pin.  
   
 ### Where to find such modules?  
-X-40 laser tape: looks like older X-40 but have 85B installed.  
+X-40 laser tape: looks like older X-40 but have 85B installed. It have only 6 screws in its case (not 7 (with 1 hidden) as in older versions).  
+Notice to the form of photodiode lens!  
 <img src="https://github.com/iliasam/Laser_tape_reverse_engineering/blob/master/PCB_photos/module_85b/shop/x-40_new.jpg" alt="drawing" height="400"/>
   
 Such module should contain 85b module: https://www.aliexpress.com/item/1005001394260306.html  
