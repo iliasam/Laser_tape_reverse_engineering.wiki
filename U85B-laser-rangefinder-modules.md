@@ -7,7 +7,7 @@ Module size: 41x17x7mm, Weight: ~4g
 Specific attribute of such modules: they have rectangular lens at the photodiode!
   
 You can see some information about reverse engineering this module here:  
-https://github.com/iliasam/Laser_tape_reverse_engineering/tree/master/PCB_photos/module_85b
+https://github.com/iliasam/Laser_tape_reverse_engineering/tree/master/PCB_photos/module_85b  
 I do not draw schematic at this time.    
    
 Firmware (including HEX files) is placed here: https://github.com/iliasam/Laser_tape_reverse_engineering/tree/master/Code/CortexM0  
