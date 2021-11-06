@@ -18,6 +18,8 @@ So you need to set "Read Unprotect" switch (it is at right) and try to connect a
 If everything is OK you should be able to load new firmware to MCU.  
 You can find build firmware here (*.hex files): https://github.com/iliasam/Laser_tape_reverse_engineering/tree/master/Code/CortexM0  
 If you don't need to have debugging functions by SWD, it is preffered to use "_boot.hex" files.  
+Program hex file to MCU and disconnect "BOOT0" pin from GND to disable bootloader.  
+Reset module power at the end.  
   
 Pinout for UART programming:  
 <img src="https://github.com/iliasam/Laser_tape_reverse_engineering/blob/master/PCB_photos/module_85b/pinout.jpg" alt="drawing" width="600"/>
