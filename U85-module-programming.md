@@ -1,4 +1,4 @@
-This module can be programmed in two different ways: with programming or by UART.
+This module can be programmed in two different ways: with a special programmer (like St-Link) or by UART.
 
 ## Using programmer
 Connect "PWRON" line to VBAT line - to power on module.  
