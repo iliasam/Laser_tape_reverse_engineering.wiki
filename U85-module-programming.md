@@ -9,7 +9,7 @@ You need to select "Connect under Reset" and Reset mode: "Hardware Reset" in opt
 ## Using UART bootloader
 This STM32 have integrated UART bootloader (DFU), that is stored in ROM (it is not possible to erase it).  
 This bootloader can be used for loading firmware to MCU without programmer. Only USB-UART converter is needed.    
-You need to connect BOOT0 line to GND and reset module to enter to bootloader.  
+You need to connect BOOT0 line to VBAT and reset module to enter to bootloader.  
 Use "STM32CubeProgrammer" utility for working with bootloader. Select "UART" mode near "Connect" button. 
   
 Original firmware of the module is locked, so you will have such message after connection:  
@@ -18,7 +18,7 @@ So you need to set "Read Unprotect" switch (it is at right) and try to connect a
 If everything is OK you should be able to load new firmware to MCU.  
 You can find build firmware here (*.hex files): https://github.com/iliasam/Laser_tape_reverse_engineering/tree/master/Code/CortexM0  
 If you don't need to have debugging functions by SWD, it is preffered to use "_boot.hex" files.  
-Program hex file to MCU and disconnect "BOOT0" pin from GND to disable bootloader.  
+Program hex file to MCU and connect "BOOT0" pin to GND (or leave it floating) to disable bootloader.  
 Reset module power at the end.  
   
 Pinout for UART programming:  
