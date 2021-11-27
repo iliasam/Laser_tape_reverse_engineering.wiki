@@ -27,8 +27,4 @@ Such module should contain 85b module: https://www.aliexpress.com/item/100500139
 Price is 22$  
 <img src="https://github.com/iliasam/Laser_tape_reverse_engineering/blob/master/PCB_photos/module_85b/shop/type1_imageA.jpg" alt="drawing" height="400"/>
 <img src="https://github.com/iliasam/Laser_tape_reverse_engineering/blob/master/PCB_photos/module_85b/shop/type1_imageB.jpg" alt="drawing" height="400"/>    
-  
-This one also should have 85b module - D30 mini: https://www.aliexpress.com/item/1005001772064136.html  
-Price is 14$   
-<img src="https://github.com/iliasam/Laser_tape_reverse_engineering/blob/master/PCB_photos/module_85b/shop/d30_mini.jpg" alt="drawing" height="400"/>
-<img src="https://github.com/iliasam/Laser_tape_reverse_engineering/blob/master/PCB_photos/module_85b/shop/d30_inside.jpg" alt="drawing" height="400"/>  
+   
