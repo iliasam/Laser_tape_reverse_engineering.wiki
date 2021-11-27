@@ -17,6 +17,8 @@ Original firmware of the module is locked, so you will have such message after c
 So you need to set "Read Unprotect" switch (it is at right) and try to connect again.
 If everything is OK you should be able to load new firmware to MCU.  
 You can find build firmware here (*.hex files): https://github.com/iliasam/Laser_tape_reverse_engineering/tree/master/Code/CortexM0  
+Select "Firmware_dist_calculation_fast_boot.hex" to use it with Arduino.  
+  
 If you don't need to have debugging functions by SWD, it is preffered to use "_boot.hex" files.  
 Program hex file to MCU and connect "BOOT0" pin to GND (or leave it floating) to disable bootloader.  
 Reset module power at the end.  
