@@ -24,6 +24,7 @@ Notice to the form of photodiode lens!
 <img src="https://github.com/iliasam/Laser_tape_reverse_engineering/blob/master/PCB_photos/module_85b/shop/x-40_new.jpg" alt="drawing" height="400"/>
   
 Such module should contain 85b module: https://www.aliexpress.com/item/1005001394260306.html  
+**Notice: according to information from https://www.hackster.io, this seller sell devices with round photodiode lens, which are not 85B!**  
 Price is 22$  
 <img src="https://github.com/iliasam/Laser_tape_reverse_engineering/blob/master/PCB_photos/module_85b/shop/type1_imageA.jpg" alt="drawing" height="400"/>
 <img src="https://github.com/iliasam/Laser_tape_reverse_engineering/blob/master/PCB_photos/module_85b/shop/type1_imageB.jpg" alt="drawing" height="400"/>    
