@@ -11,6 +11,7 @@ https://github.com/iliasam/Laser_tape_reverse_engineering/tree/master/PCB_photos
 I do not draw schematic at this time.    
    
 Firmware (including HEX files) is placed here: https://github.com/iliasam/Laser_tape_reverse_engineering/tree/master/Code/CortexM0  
+12/2021 Notice that temperature compensation method is taken from previous modules, so temperature compensation can work badly.  
   
 ### Current changes of hardware and firmware (comparing to 701/703A modules) (10/2021):  
 * 85U modules are more sensitive at shorter distances (< 30 cm). Sensitivity of older bigger modules dropped significantly when object was close to rangefinder module.  
