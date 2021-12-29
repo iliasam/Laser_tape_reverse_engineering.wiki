@@ -19,7 +19,8 @@ Use "STM32CubeProgrammer" utility for working with bootloader. Select "UART" mod
   
 Original firmware of the module is locked, so you will have such message after connection:  
 <img src="https://github.com/iliasam/Laser_tape_reverse_engineering/blob/master/PCB_photos/module_85b/prog1.png" alt="drawing" width="800"/>  
-So you need to set "Read Unprotect" switch (it is at right) and try to connect again.
+  
+So you need to set "Read Unprotect" switch (it is at right) and try to connect again. **This will erase original firmware!**  
 If everything is OK you should be able to load new firmware to MCU.  
 You can find build firmware here (*.hex files): https://github.com/iliasam/Laser_tape_reverse_engineering/tree/master/Code/CortexM0  
 Select "Firmware_dist_calculation_fast_boot.hex" to use it with Arduino.  
