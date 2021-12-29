@@ -3,8 +3,9 @@ This module can be programmed in two different ways: with a special programmer (
 ## Using programmer
 Connect "PWRON" line to VBAT line - to power on module.  
 You need to connect SWDIO, SWCLK, NRST, GND to your programmer (ST-Link for example).  
-Notice that NRST must be connected!  
+Notice that NRST must be connected! You programmer must have special reset pin (cheap Chinese St-Link dongles don't have it).  
 You need to select "Connect under Reset" and Reset mode: "Hardware Reset" in options of your programmer software.  
+This method is recommending if you are planning to change source code.  
 
 ## Using UART bootloader
 This STM32 have integrated UART bootloader (DFU), that is stored in ROM (it is not possible to erase it).  
