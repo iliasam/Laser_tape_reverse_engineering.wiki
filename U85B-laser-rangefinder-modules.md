@@ -1,3 +1,5 @@
+Update from 29.12.2021 - current firmware is working not stable at certain conditions (high amplitude and certain distances)!!  
+  
 U85B is a name of modern modules that are used in laser tape measures.  
 PCB of the module is marked as 85B.  
 Notice that pervious version of such modules is exists: 81B, but I can't guaranty that my firmware will work well at 81B hardware.  
