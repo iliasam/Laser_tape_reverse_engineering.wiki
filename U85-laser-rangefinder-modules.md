@@ -1,7 +1,12 @@
 **Update from 29.12.2021 - current firmware is working not stable at certain conditions (high amplitude and certain distances)**   
+See https://github.com/iliasam/Laser_tape_reverse_engineering/issues/5  
   
+Currently two types of laser tape measure modules are exists: U85A and U85B.
+
+
+
 U85B is a name of modern modules that are used in laser tape measures.  
-PCB of the module is marked as 85B.  
+PCB of the module is marked as 85A/85B.  
 Notice that pervious version of such modules is exists: 81B, but I can't guaranty that my firmware will work well at 81B hardware.  
 Module size: 41x17x7mm, Weight: ~4g  
 <img src="https://github.com/iliasam/Laser_tape_reverse_engineering/blob/master/PCB_photos/module_85b/dimensions.png" alt="drawing" width="500"/>
