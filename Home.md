@@ -7,7 +7,7 @@ UPD 11/2019: Attention: It was found that newer "x-40" laser tape measures come 
 Module dimensions: 25x13x50 mm.  
 
 **UPD 10/2021: Added support for "U85B" modules that are used in modern lasr tape measures!**  
-See: https://github.com/iliasam/Laser_tape_reverse_engineering/wiki/U85B-laser-rangefinder-modules  
+See: https://github.com/iliasam/Laser_tape_reverse_engineering/wiki/U85-laser-rangefinder-modules
 
 Big article in Russian: https://habr.com/post/327642/  
 Google translated: [Link](https://habr-com.translate.goog/en/post/327642/?_x_tr_sl=auto&_x_tr_tl=en&_x_tr_hl=ru&_x_tr_pto=nui).  
