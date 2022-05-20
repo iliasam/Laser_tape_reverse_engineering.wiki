@@ -13,12 +13,12 @@ This bootloader can be used for loading firmware to MCU without programmer. Only
 You need to connect BOOT0 line to VBAT and reset module to enter to bootloader. Laser is usually on in this mode.   
   
 Pinout for UART programming:  
-<img src="https://github.com/iliasam/Laser_tape_reverse_engineering/blob/master/PCB_photos/module_85b/pinout.jpg" alt="drawing" width="600"/>  
+<img src="https://github.com/iliasam/Laser_tape_reverse_engineering/blob/master/PCB_photos/module_U85/pinout.jpg" alt="drawing" width="600"/>  
   
 Use "STM32CubeProgrammer" utility for working with bootloader. Select "UART" mode near "Connect" button. 
   
 Original firmware of the module is locked, so you will have such message after connection:  
-<img src="https://github.com/iliasam/Laser_tape_reverse_engineering/blob/master/PCB_photos/module_85b/prog1.png" alt="drawing" width="800"/>  
+<img src="https://github.com/iliasam/Laser_tape_reverse_engineering/blob/master/PCB_photos/module_U85/prog1.png" alt="drawing" width="800"/>  
   
 So you need to set "Read Unprotect" switch (it is at right) and try to connect again. **This will erase original firmware!**  
 If everything is OK you should be able to load new firmware to MCU.  
