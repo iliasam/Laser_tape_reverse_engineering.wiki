@@ -6,7 +6,7 @@ Supported module types are: "512A" and "701A", "703A".
 UPD 11/2019: Attention: It was found that newer "x-40" laser tape measures come with "M88B" modules. Marking is "88B" at the PCB near MCU. That modules are based on STM32F0 MCU (it has QFN-32 package). That modules are not supported by my firmware!  
 Module dimensions: 25x13x50 mm.  
 
-**UPD 10/2021: Added support for "U85B" modules that are used in modern lasr tape measures!**  
+**UPD 10/2021: Added support for "U85A"/"U85B" modules that are used in modern laser tape measures!**  
 See: https://github.com/iliasam/Laser_tape_reverse_engineering/wiki/U85-laser-rangefinder-modules
 
 Big article in Russian: https://habr.com/post/327642/  
