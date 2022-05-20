@@ -1,6 +1,3 @@
-**Update from 29.12.2021 - current firmware is working not stable at certain conditions (high amplitude and certain distances)**   
-See https://github.com/iliasam/Laser_tape_reverse_engineering/issues/5  
-  
 Currently two types of modern laser tape measure modules are exists: U85A and U85B:  
 <img src="https://github.com/iliasam/Laser_tape_reverse_engineering/blob/master/PCB_photos/module_U85/PWR_side.JPG" alt="drawing" width="700"/>  
 PCB of the module is marked as 85A/85B.  
