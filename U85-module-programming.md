@@ -30,5 +30,5 @@ If you don't need to have debugging functions by SWD, it is preferred to use "_b
 Program hex file to MCU and **connect "BOOT0" pin to GND (or leave it floating)** to disable bootloader.  
 Reset module power at the end.  
   
-**See this video with example of unlocking and writing firmware**: [Link](https://user-images.githubusercontent.com/10147086/146648515-e8e14f07-e56d-4fbf-a08f-5b903e57361a.mp4 )  
+**See this video with example of unlocking and writing firmware**: [LINK](https://user-images.githubusercontent.com/10147086/146648515-e8e14f07-e56d-4fbf-a08f-5b903e57361a.mp4 )  
   
