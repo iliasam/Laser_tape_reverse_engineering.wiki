@@ -13,10 +13,10 @@ This method is recommending if you are planning to change source code.
 ## Using UART bootloader
 This STM32 have integrated UART bootloader (DFU), that is stored in ROM (it is not possible to erase it).  
 This bootloader can be used for loading firmware to MCU without programmer. Only USB-UART converter is needed.    
-You need to connect BOOT0 line to VBAT and reset module to enter to bootloader. Laser is usually on in this mode.   
+You need to connect BOOT0 line to VBAT and reset module (power off/on) to enter to bootloader. Laser is usually on in this mode.   
   
-Pinout for UART programming:  
-<img src="https://github.com/iliasam/Laser_tape_reverse_engineering/blob/master/PCB_photos/module_U85/pinout.jpg" alt="drawing" width="600"/>  
+Pinout for UART programming (U85A module):  
+<img src="https://github.com/iliasam/Laser_tape_reverse_engineering/blob/master/PCB_photos/module_U85/U85A_bootloader_programming.JPG" alt="drawing" width="1000"/>  
   
 Use "STM32CubeProgrammer" utility for working with bootloader. Select "UART" mode near "Connect" button. 
   
