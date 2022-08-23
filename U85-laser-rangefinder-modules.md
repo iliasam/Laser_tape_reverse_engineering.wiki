@@ -5,7 +5,7 @@ Another side:
 <img src="https://github.com/iliasam/Laser_tape_reverse_engineering/blob/master/PCB_photos/module_U85/MCU_side.JPG" alt="drawing" width="700"/>  
 It looks like that 85A version is designed to be powered from Li-ion battery with 3.7-4.2V, and MCU of this module is powered by linear 3.3V LDO.  
 Otherwise, 85B is designed to be powered from two AAA batteries, so it have step-up DC converter that produce 3.5V - to power MCU.  
-Firmware is same for both types of modules.  
+Firmware is the same for both types of modules.  
   
 Notice that pervious version of such modules is exists: 81B, but I can't guaranty that my firmware will work well at 81B hardware.  
 Module size: 41x17x7mm, Weight: ~4g  
@@ -18,6 +18,9 @@ https://github.com/iliasam/Laser_tape_reverse_engineering/tree/master/PCB_photos
 I do not draw schematic at this time.    
    
 Firmware (including HEX files) is placed here: https://github.com/iliasam/Laser_tape_reverse_engineering/tree/master/Code/CortexM0  
+  
+Pinout:  
+<img src="https://github.com/iliasam/Laser_tape_reverse_engineering/blob/master/PCB_photos/module_U85/pinout.jpg" alt="drawing" width="600"/>  
   
 ### Current changes of hardware and firmware (comparing to 701/703A modules) (10/2021):  
 * U85 modules are more sensitive at shorter distances (< 30 cm). Sensitivity of older bigger modules dropped significantly when object was close to rangefinder module.  
