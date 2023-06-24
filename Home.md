@@ -9,6 +9,8 @@ Module dimensions: 25x13x50 mm.
 **UPD 10/2021: Added support for "U85A"/"U85B" modules that are used in modern laser tape measures!**  
 See: https://github.com/iliasam/Laser_tape_reverse_engineering/wiki/U85-laser-rangefinder-modules
 
+**UPD 2023: Notice that newer B2A and C5B modules are exists, and they are probably not compatible with U85 firmware!**  
+
 Big article in Russian: https://habr.com/post/327642/  
 Google translated: [Link](https://habr-com.translate.goog/en/post/327642/?_x_tr_sl=auto&_x_tr_tl=en&_x_tr_hl=ru&_x_tr_pto=nui).  
 Another project page: https://hackaday.io/project/25515-cheap-laser-tape-measure-reverse-engineering  
