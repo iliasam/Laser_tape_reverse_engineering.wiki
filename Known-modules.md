@@ -24,7 +24,21 @@ Form factor: standard
 MCU: STM32F0 ?  
 Power: 2x1.5V  
 NOT Supported by this project  
+Marking is "88B" at the PCB near MCU  
 
+### MB2A module
+Form factor: standard  
+MCU: ?  
+Power: 2x1.5V  
+Another name of M88B?  
+NOT Supported by this project  
+
+### MB2D module
+Form factor: standard  
+MCU: ?  
+Power: 2x1.5V  
+NOT Supported by this project  
+  
 ***
 
 ### U85A module
@@ -40,3 +54,20 @@ MCU: STM32F03x? ID:0x444
 Power: 2x1.5V    
 Supported by this project  
 Tested by "iliasam"  
+
+### B2A module
+Form factor: small  
+MCU: STM32G03/04 ID:0x466 ?  
+Power: 3.7-4.2V ??  
+NOT Supported by this project  
+
+### U81B module
+Form factor: small  
+MCU: STM32F03x?  
+Power: 2x1.5V  ??  
+NOT Supported by this project  
+
+### SW85 module
+https://www.jrt-measure.com/2022-new-laser-distance-sensor/62218959.html  
+Form factor: small+FPC  
+NOT Supported by this project  
