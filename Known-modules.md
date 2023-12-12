@@ -23,7 +23,7 @@ Tested by users of "hackster.io"
 Form factor: standard  
 MCU: STM32F0 ?  
 Power: 2x1.5V  
-**NOT Supported by this project **  
+NOT Supported by this project  
 
 ***
 
