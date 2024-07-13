@@ -11,7 +11,7 @@ You need to select "Connect under Reset" and Reset mode: "Hardware Reset" in opt
 This method is recommending if you are planning to change source code.  
 
 ## Using UART bootloader
-This STM32 have integrated UART bootloader (DFU), that is stored in ROM (it is not possible to erase it).  
+This STM32 has an integrated UART bootloader (DFU), that is stored in ROM (it is not possible to erase it).  
 This bootloader can be used for loading firmware to MCU without programmer. Only USB-UART converter is needed.    
 You need to connect BOOT0 line to VBAT and reset module (power off/on) to enter to bootloader. Laser is usually on in this mode.   
   
