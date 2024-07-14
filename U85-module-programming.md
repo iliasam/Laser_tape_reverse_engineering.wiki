@@ -1,6 +1,7 @@
 This module can be programmed in two different ways: with a special programmer (like St-Link) or by UART.  
-U85A modules require +3.7V as VBAT.  
+U85A modules require +3.7-4.2V as VBAT.  
 You can connect power lines (VBAT, GND) to the bigger pads at the PCB, which are used to connect battery.  
+Notice that original factory firmware is protected from reading, so you can erase and rewrite it, but you can't restore original firmware!  
   
 ## Using programmer
 Connect "PWRON" line to VBAT line - to power on module.  
