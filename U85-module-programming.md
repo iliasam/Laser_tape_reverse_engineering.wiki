@@ -6,7 +6,7 @@ Notice that original factory firmware is protected from reading, so you can eras
 ## Using programmer
 Connect "PWRON" line to VBAT line - to power on module.  
 You need to connect SWDIO, SWCLK, NRST, GND to your programmer (ST-Link for example).  
-Also it is recommended to connect VBAT to TVCC (target VCC) input pin if your programmer has it (like original St-Link).  
+Also it is recommended to connect MCU VDD to TVCC (target VCC) input pin if your programmer has it (like original St-Link).  
 Notice that NRST must be connected! **You programmer must have a special reset pin** (cheap Chinese St-Link dongles don't have it).  
 You need to select "Connect under Reset" and Reset mode: "Hardware Reset" in options of your programmer software.  
 This method is recommending if you are planning to change source code.  
