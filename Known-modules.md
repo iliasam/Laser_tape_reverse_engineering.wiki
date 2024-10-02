@@ -67,6 +67,13 @@ MCU: STM32F03x?
 Power: 2x1.5V  ??  
 NOT Supported by this project  
 
+### C5B module
+https://www.jrt-measure.com/news/2022-new-arrival-c5b-20m-accurate-laser-measure-sensors-serial-jrt-measure-99274.html  
+Form factor: small  
+MCU: ??  
+Power: 2x1.5V ??  
+NOT Supported by this project  
+  
 ### SW85 module
 https://www.jrt-measure.com/2022-new-laser-distance-sensor/62218959.html  
 Form factor: small+FPC  
