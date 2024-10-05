@@ -57,24 +57,23 @@ Tested by "iliasam"
 
 ### B2A module
 Form factor: small  
-MCU: STM32G03/04 ID:0x466 ChipMarking:NM002 ?  
+MCU: STM32G03/04? ID:0x466 ChipMarking:NM002   
 Power: 3.7-4.2V ??  
 NOT Supported by this project  
-
-
+See this article (Chinese): https://mbb.eet-china.com/tech/t5/160767.html  
+  
 ### U81B module
 Form factor: small  
 MCU: STM32F03x?  
 Power: 2x1.5V  ??  
 NOT Supported by this project  
-
+  
 ### C5B module
 https://www.jrt-measure.com/news/2022-new-arrival-c5b-20m-accurate-laser-measure-sensors-serial-jrt-measure-99274.html  
 Form factor: small  
 MCU: ??  
 Power: 2x1.5V ??  
 NOT Supported by this project  
-See this article (Chinese): https://mbb.eet-china.com/tech/t5/160767.html  
   
 ### SW85 module
 https://www.jrt-measure.com/2022-new-laser-distance-sensor/62218959.html  
