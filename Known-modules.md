@@ -30,13 +30,14 @@ Marking is "88B" at the PCB near MCU
 Form factor: standard  
 MCU: ?  
 Power: 2x1.5V  
-Another name of M88B?  
+Supports Modbus RTU (rs485 bus)  
 NOT Supported by this project  
 
 ### MB2D module
 Form factor: standard  
 MCU: ?  
 Power: 2x1.5V  
+20 Hz variant ?  
 NOT Supported by this project  
   
 ***
