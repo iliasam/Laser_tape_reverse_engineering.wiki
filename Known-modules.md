@@ -43,21 +43,21 @@ NOT Supported by this project
 
 ### U85A module
 Form factor: small  
-MCU: STM32F03x? ID:0x444   
+MCU: STM32F03x? ID:0x444 ChipMarking:NM001   
 Power: 3.7-4.2V  
 Supported by this project  
 Tested by "iliasam"  
 
 ### U85B module
 Form factor: small  
-MCU: STM32F03x? ID:0x444   
+MCU: STM32F03x? ID:0x444 ChipMarking:NM001  
 Power: 2x1.5V    
 Supported by this project  
 Tested by "iliasam"  
 
 ### B2A module
 Form factor: small  
-MCU: STM32G03/04 ID:0x466 ?  
+MCU: STM32G03/04 ID:0x466 ChipMarking:NM002 ?  
 Power: 3.7-4.2V ??  
 NOT Supported by this project  
 
