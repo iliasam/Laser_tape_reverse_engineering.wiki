@@ -1,3 +1,5 @@
+All modules are made by "JRT Meter Technology Co., Ltd" - https://www.jrt-measure.com/   
+  
 ### 512A module
 Form factor: standard  
 MCU: STM32F100C8T6  
