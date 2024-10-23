@@ -61,8 +61,9 @@ Tested by "iliasam"
 ### B2A module
 Form factor: small  
 MCU: STM32G041K8? ID:0x466 ChipMarking:NM002   
-Power: 3.7-4.2V ??  
-NOT Supported by this project  
+Power: 3.7-4.2V
+Supported by this project  
+Tested by "iliasam" 
 See this article (Chinese): https://mbb.eet-china.com/tech/t5/160767.html  
   
 ### U81B module
