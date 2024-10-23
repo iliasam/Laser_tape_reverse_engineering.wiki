@@ -19,7 +19,7 @@ This module can be reprogrammed in with a special programmer (like St-Link).
 Looks like that STM32 UART bootloader is disabled at the factory.  
 B2A module requires +3.7-4.2V as VBAT.  
 You can connect power lines (VBAT, GND) to the bigger pads at the PCB, which are used to connect battery.   
-**Notice that original factory firmware is protected from reading, so you can erase and rewrite it, but you can't restore original firmware!  **
+**Notice that original factory firmware is protected from reading, so you can erase and rewrite it, but you can't restore original firmware!**  
 Connect "PWRON" line to VBAT line - to power on module.  
 You need to connect SWDIO, SWCLK, GND to your programmer (ST-Link for example).  
 I was able to erase original firmware using cheap ST-Link clone. NRST was not needed for that.  
