@@ -66,6 +66,11 @@ Supported by this project
 Tested by "iliasam"  
 See this article (Chinese): https://mbb.eet-china.com/tech/t5/160767.html  
   
+### 3C7 module
+Form factor: small  
+MCU: STM32G041K8? ID:0x466 ChipMarking:NM002   
+Power: 3.7-4.2V  
+  
 ### U81B module
 Form factor: small  
 MCU: STM32F03x?  
