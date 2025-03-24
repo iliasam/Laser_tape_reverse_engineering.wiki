@@ -23,7 +23,9 @@ You can connect power lines (VBAT, GND) to the bigger pads at the PCB, which are
 Connect "PWRON" line to VBAT line - to power on module.  
 You need to connect SWDIO, SWCLK, GND to your programmer (ST-Link for example).  
 I was able to erase original firmware using cheap ST-Link clone. NRST was not needed for that.  
-I think that the best way for erasing original firmware and removing protections is to use "STM32 ST-LINK Utility" as described here: https://www.hackster.io/iliasam/making-a-cheap-laser-rangefinder-for-arduino-4dd849
+I think that the best way for erasing original firmware and removing protections is to use "STM32 ST-LINK Utility" as described here: https://www.hackster.io/iliasam/making-a-cheap-laser-rangefinder-for-arduino-4dd849  
+  
+You can see 0xFFFF0040 in Flash after removing protection. This advise can help - https://community.st.com/t5/stm32-mcus-security/flash-bricked-after-rdp-changes-on-several-stm32g0/m-p/190151/highlight/true#M2716  
   
 ### Where to find such modules?  
 D30 laser tape measure:  
