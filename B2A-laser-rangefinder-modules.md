@@ -1,6 +1,8 @@
 PCB of the module is marked as B2A.  
 <img src="https://github.com/iliasam/Laser_tape_reverse_engineering/blob/master/PCB_photos/module_B2A/B2A_reverse.JPG" alt="drawing" width="700"/>  
 PCB is similar to U85x modules, but MCU is changed to STM32G041K8?  
+Chip ID = 0x466, Chip Marking = NM002  
+  
 PLL was changed from "SI5351A" to "GRANDMICRO GM5351". This IC is NOT compatible with SI5351A in I2C protocol. I can't find Register Map documentation for it, so I had to implement chip init and configuration using logged i2c data.  
 This is why I can't use my own frequencies and need to use frequencies from original firmware.  
   
